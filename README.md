@@ -5,7 +5,7 @@ This project is a team assignment from GET Academy (Start IT).
 We built a simple **virtual pet game** using HTML, CSS, and JavaScript.
 
 ## Live Demo
-(Add GitHub Pages link here)
+https://malinfossum.github.io/getacademy-tamagochi/
 
 ## Description
 
