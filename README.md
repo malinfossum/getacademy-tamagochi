@@ -1,37 +1,31 @@
 # Team Assignment 2 – Tamagotchi
 
-This project is a team assignment from GET Academy (Start IT).
+A team assignment from Get Academy (Start IT) where we built a simple virtual pet game using HTML, CSS, and JavaScript.
 
-We built a simple **virtual pet game** using HTML, CSS, and JavaScript.
+---
 
-## Live Demo
+## Usage
+
+### Live Demo
 https://malinfossum.github.io/getacademy-tamagochi/
 
-## Description
+### Run Locally
 
-The player takes care of a virtual cat with three core stats:
+Open `index.html` directly in your browser  
+or use **Live Server** in VS Code.
 
-- Hunger
-- Fun
-- Cleanliness
+---
 
-The stats decrease over time.
-If health reaches 0, the game stops and displays **Game Over**.
+## Features
 
-## Functionality
+- Virtual pet with multiple stats
+- Time-based stat reduction
+- Game over logic when a stat reaches 0
 
-- Animated cat (GIF-based state changes)
-- Time-based stat reduction using `setInterval()`
-- Stats capped between 0–100
-- Game over logic using `clearInterval()`
-- Restart functionality
+---
 
-## Technology
+## Documentation
 
-- HTML
-- CSS
-- JavaScript
+This project simulates a virtual pet where player actions affect time-based stat changes and game state.
 
-## Team
-
-Created as a collaborative team assignment focusing on logic, state management, and game mechanics.
+It was built to practice state management, interval-based logic, conditional rendering, and team collaboration on a shared JavaScript codebase.
